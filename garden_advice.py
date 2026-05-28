@@ -1,6 +1,6 @@
 # Hardcoded values for the season and plant type
 season = input("Enter Season: ")  # Replaced with input() to allow user interaction.
-plant_type = "flower"  # TODO: Replace with input() to allow user interaction.
+plant_type = input("Enter plant type: ")  # Replaced with input() to allow user interaction.
 
 # Variable to hold gardening advice
 advice = ""
